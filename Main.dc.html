@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Намаз и азкары — приложение для Android</title>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,300..800&amp;family=Noto+Naskh+Arabic:wght@500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#2D6A99}a:hover{color:#1F4E73}
+.phone img{display:block;width:100%;height:auto}
+.shots::-webkit-scrollbar{height:8px}.shots::-webkit-scrollbar-thumb{background:#D3DDE4;border-radius:4px}
+</style>
+</helmet>
+<div style="font-family: 'Roboto Flex', system-ui, sans-serif; color: #152120; background: #FFFFFF; overflow: hidden">
+
+<header style="position: relative; background: radial-gradient(1200px 600px at 85% 10%, rgba(45,106,153,0.16), rgba(45,106,153,0) 60%), radial-gradient(800px 500px at 0% 100%, rgba(54,115,80,0.10), rgba(54,115,80,0) 60%); padding: 0 24px">
+<svg aria-hidden="true" width="620" height="620" viewBox="0 0 200 200" style="position: absolute; right: -160px; top: -140px; opacity: 0.5">
+<g fill="none" stroke="#2D6A99" stroke-opacity="0.25" stroke-width="0.7">
+<rect x="45" y="45" width="110" height="110"></rect>
+<rect x="45" y="45" width="110" height="110" transform="rotate(45 100 100)"></rect>
+<circle cx="100" cy="100" r="78"></circle><circle cx="100" cy="100" r="40"></circle>
+</g>
+</svg>
+<div style="position: relative; max-width: 1160px; margin: 0 auto; padding: 28px 0 72px; display: flex; flex-direction: column; gap: 48px">
+<nav style="display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<div style="display: flex; align-items: center; gap: 12px">
+<img src="./assets/679a1de49993ce9b68a0da076479c8dd.png" alt="" style="width: 40px; height: 40px; border-radius: 11px">
+<b style="font-size: 18px; font-weight: 700">Намаз и азкары</b>
+</div>
+<div style="display: flex; gap: 22px; font-size: 15px; flex-wrap: wrap">
+<a href="#features" style="text-decoration: none; color: #3F4B48">Возможности</a>
+<a href="#screens" style="text-decoration: none; color: #3F4B48">Скриншоты</a>
+<a href="#privacy" style="text-decoration: none; color: #3F4B48">Приватность</a>
+</div>
+</nav>
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; gap: 10px; flex-wrap: wrap">
+<span style="font-size: 13px; font-weight: 600; color: #2D6A99; background: rgba(45,106,153,0.10); border-radius: 999px; padding: 7px 14px">Android</span>
+<span style="font-size: 13px; font-weight: 600; color: #367350; background: rgba(54,115,80,0.10); border-radius: 999px; padding: 7px 14px">Бесплатно</span>
+<span style="font-size: 13px; font-weight: 600; color: #86652A; background: rgba(134,101,42,0.11); border-radius: 999px; padding: 7px 14px">Работает без интернета</span>
+</div>
+<h1 style="margin: 0; font-size: clamp(44px, 6vw, 76px); line-height: 1.02; font-weight: 800; letter-spacing: -2px">Время намаза, кибла и азкары — в одном спокойном приложении</h1>
+<p style="margin: 0; font-size: 20px; line-height: 1.55; color: #3F4B48; max-width: 600px">Точное расписание по методу ДУМ России, стрелка на Каабу с вибрацией, утренние и вечерние азкары и азан в уведомлении. Без рекламы, без регистрации, без лишнего.</p>
+<div style="display: flex; gap: 14px; flex-wrap: wrap; padding-top: 6px">
+<a href="https://t.me/invtcsxtvkml/23" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 10px; background: #2D6A99; color: #FFFFFF; text-decoration: none; font-size: 17px; font-weight: 650; padding: 16px 26px; border-radius: 16px; min-height: 24px">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+Скачать для Android</a>
+<a href="#screens" style="display: inline-flex; align-items: center; background: rgba(45,106,153,0.09); color: #1F4E73; text-decoration: none; font-size: 17px; font-weight: 600; padding: 16px 26px; border-radius: 16px; min-height: 24px">Посмотреть экраны</a>
+</div>
+</div>
+<div style="flex: 1 1 300px; display: flex; justify-content: center; gap: 18px; align-items: flex-end">
+<div class="phone" style="width: 260px; border-radius: 40px; padding: 9px; background: #152120; box-shadow: 0 30px 60px -20px rgba(21,33,32,0.35)"><img src="./assets/faebe6219da0201c73509cc71c93e991.jpg" alt="Экран «Время»: следующий намаз Аср через 43 минуты и расписание на день" style="border-radius: 32px"></div>
+</div>
+</div>
+</div>
+</header>
+
+<section id="features" style="padding: 88px 24px">
+<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-direction: column; gap: 10px; max-width: 700px">
+<div style="font-size: 14px; letter-spacing: 3px; text-transform: uppercase; font-weight: 700; color: #66726F">Возможности</div>
+<h2 style="margin: 0; font-size: 42px; font-weight: 800; letter-spacing: -1px; line-height: 1.1">Всё нужное на каждый день — и ничего лишнего</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px">
+<div style="background: rgba(45,106,153,0.08); border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="none" stroke="#2D6A99" stroke-width="3"></circle><path d="M20 10v10l7 5" fill="none" stroke="#2D6A99" stroke-width="3" stroke-linecap="round"></path></svg>
+<h3 style="margin: 0; font-size: 22px; font-weight: 750">Время намазов</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3F4B48">Расчёт по солнцу для вашего города — автоматически по GPS или вручную. По умолчанию — официальный метод ДУМ России, ещё 6 методов и свои углы, Аср по-ханафитски, поправки в минутах под вашу мечеть.</p>
+</div>
+<div style="background: rgba(134,101,42,0.09); border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40"><path d="M20 3l9 30-9-6-9 6z" fill="#86652A"></path></svg>
+<h3 style="margin: 0; font-size: 22px; font-weight: 750">Кибла</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3F4B48">Стрелка указывает на Каабу. Когда телефон смотрит точно на киблу, стрелка становится зелёной и телефон коротко вибрирует. Без компаса — подсказка по градусам и по солнцу.</p>
+</div>
+<div style="background: rgba(54,115,80,0.09); border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40"><rect x="9" y="9" width="22" height="22" fill="none" stroke="#367350" stroke-width="3"></rect><rect x="9" y="9" width="22" height="22" fill="none" stroke="#367350" stroke-width="3" transform="rotate(45 20 20)"></rect></svg>
+<h3 style="margin: 0; font-size: 22px; font-weight: 750">60 азкаров</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3F4B48">Утренние и вечерние, после намаза и на каждый день. Арабский текст мусхафным почерком, транслитерация, перевод, источник хадиса и число повторений.</p>
+</div>
+<div style="background: rgba(160,86,52,0.09); border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40"><path d="M10 28V18a10 10 0 0 1 20 0v10l3 4H7z" fill="none" stroke="#A05634" stroke-width="3" stroke-linejoin="round"></path><circle cx="20" cy="36" r="2.5" fill="#A05634"></circle></svg>
+<h3 style="margin: 0; font-size: 22px; font-weight: 750">Азан в уведомлении</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3F4B48">Уведомление со звуком азана в минуту наступления намаза — даже при закрытом приложении. Отдельные напоминания об утренних и вечерних азкарах.</p>
+</div>
+<div style="background: rgba(87,79,160,0.09); border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40"><rect x="5" y="5" width="13" height="13" rx="3" fill="#574FA0"></rect><rect x="22" y="5" width="13" height="13" rx="3" fill="none" stroke="#574FA0" stroke-width="3"></rect><rect x="5" y="22" width="30" height="13" rx="3" fill="none" stroke="#574FA0" stroke-width="3"></rect></svg>
+<h3 style="margin: 0; font-size: 22px; font-weight: 750">Виджеты</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3F4B48">На главный экран: следующий намаз с отсчётом и расписание дня; календарь по хиджре с григорианскими датами.</p>
+</div>
+<div style="background: rgba(154,71,98,0.09); border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="none" stroke="#9A4762" stroke-width="3"></circle><path d="M4 20h32M20 4c5 5 5 27 0 32M20 4c-5 5-5 27 0 32" fill="none" stroke="#9A4762" stroke-width="2.5"></path></svg>
+<h3 style="margin: 0; font-size: 22px; font-weight: 750">Русский, English, العربية</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3F4B48">Три языка интерфейса, полное зеркалирование для арабского, светлая и тёмная темы. Дата по хиджре (Умм аль-Кура) с поправкой ±2 дня.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="screens" style="padding: 88px 0; background: #F4F7F8">
+<div style="max-width: 1160px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-size: 14px; letter-spacing: 3px; text-transform: uppercase; font-weight: 700; color: #66726F">Скриншоты</div>
+<h2 style="margin: 0; font-size: 42px; font-weight: 800; letter-spacing: -1px; line-height: 1.1">Как это выглядит</h2>
+</div>
+<div class="shots" style="max-width: 1208px; margin: 36px auto 0; padding: 4px 24px 24px; display: flex; gap: 24px; overflow-x: auto; box-sizing: border-box">
+<figure style="margin: 0; flex: none; width: 230px; display: flex; flex-direction: column; gap: 12px"><div class="phone" style="border-radius: 34px; padding: 8px; background: #152120"><img src="./assets/faebe6219da0201c73509cc71c93e991.jpg" alt="Экран «Время»" style="border-radius: 27px"></div><figcaption style="font-size: 15px; line-height: 1.4; color: #2C3836"><b>Время.</b> Следующий намаз, отсчёт и полоса суток.</figcaption></figure>
+<figure style="margin: 0; flex: none; width: 230px; display: flex; flex-direction: column; gap: 12px"><div class="phone" style="border-radius: 34px; padding: 8px; background: #152120"><img src="./assets/10b65c7a40923c44f1a622003a559804.jpg" alt="Экран «Кибла»" style="border-radius: 27px"></div><figcaption style="font-size: 15px; line-height: 1.4; color: #2C3836"><b>Кибла.</b> Стрелка, расстояние до Каабы, солнце.</figcaption></figure>
+<figure style="margin: 0; flex: none; width: 230px; display: flex; flex-direction: column; gap: 12px"><div class="phone" style="border-radius: 34px; padding: 8px; background: #152120"><img src="./assets/cd26a89f72ce6a0f5570db00934ad254.jpg" alt="Экран «Азкары»" style="border-radius: 27px"></div><figcaption style="font-size: 15px; line-height: 1.4; color: #2C3836"><b>Азкары.</b> Текст, транслитерация, перевод, источник.</figcaption></figure>
+<figure style="margin: 0; flex: none; width: 230px; display: flex; flex-direction: column; gap: 12px"><div class="phone" style="border-radius: 34px; padding: 8px; background: #152120"><img src="./assets/c0086faba494e37b553e1b789ac9c4ed.jpg" alt="Экран «Время» в тёмной теме" style="border-radius: 27px"></div><figcaption style="font-size: 15px; line-height: 1.4; color: #2C3836"><b>Тёмная тема.</b> Сама включается вместе с системной.</figcaption></figure>
+<figure style="margin: 0; flex: none; width: 230px; display: flex; flex-direction: column; gap: 12px"><div class="phone" style="border-radius: 34px; padding: 8px; background: #152120"><img src="./assets/18d75a473e5586ad3d697435b3e0718b.jpg" alt="Азкары на арабском интерфейсе" style="border-radius: 27px"></div><figcaption style="font-size: 15px; line-height: 1.4; color: #2C3836"><b>العربية.</b> Интерфейс справа налево.</figcaption></figure>
+<figure style="margin: 0; flex: none; width: 230px; display: flex; flex-direction: column; gap: 12px"><div class="phone" style="border-radius: 34px; padding: 8px; background: #152120"><img src="./assets/dfe73dc5bc1f65b0398ac224d848af9b.jpg" alt="Экран «Настройки»" style="border-radius: 27px"></div><figcaption style="font-size: 15px; line-height: 1.4; color: #2C3836"><b>Настройки.</b> Язык, тема, город, метод расчёта.</figcaption></figure>
+</div>
+</section>
+
+<section id="privacy" style="padding: 88px 24px">
+<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 14px">
+<div style="font-size: 14px; letter-spacing: 3px; text-transform: uppercase; font-weight: 700; color: #66726F">Приватность</div>
+<h2 style="margin: 0; font-size: 42px; font-weight: 800; letter-spacing: -1px; line-height: 1.1">Ваши данные остаются у вас</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #3F4B48">Приложение не выходит в интернет вообще: в нём нет разрешения на доступ к сети. Все расчёты — на телефоне.</p>
+</div>
+<div style="flex: 999 1 520px; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px">
+<div style="border: 1.5px solid #E4E9E8; border-radius: 20px; padding: 22px; display: flex; gap: 14px; align-items: flex-start"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" style="flex: none"><path d="M12 2l9 3v7c0 6-4 9-9 10-5-1-9-4-9-10V5z" fill="#367350"></path></svg><span style="font-size: 16px; line-height: 1.45"><b>Без рекламы</b> и без трекеров</span></div>
+<div style="border: 1.5px solid #E4E9E8; border-radius: 20px; padding: 22px; display: flex; gap: 14px; align-items: flex-start"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" style="flex: none"><path d="M12 2l9 3v7c0 6-4 9-9 10-5-1-9-4-9-10V5z" fill="#367350"></path></svg><span style="font-size: 16px; line-height: 1.45"><b>Без регистрации</b> и аккаунтов</span></div>
+<div style="border: 1.5px solid #E4E9E8; border-radius: 20px; padding: 22px; display: flex; gap: 14px; align-items: flex-start"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" style="flex: none"><path d="M12 2l9 3v7c0 6-4 9-9 10-5-1-9-4-9-10V5z" fill="#367350"></path></svg><span style="font-size: 16px; line-height: 1.45"><b>Местоположение</b> не покидает телефон</span></div>
+<div style="border: 1.5px solid #E4E9E8; border-radius: 20px; padding: 22px; display: flex; gap: 14px; align-items: flex-start"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" style="flex: none"><path d="M12 2l9 3v7c0 6-4 9-9 10-5-1-9-4-9-10V5z" fill="#367350"></path></svg><span style="font-size: 16px; line-height: 1.45"><b>Работает офлайн</b> — в самолёте и в дороге</span></div>
+</div>
+</div>
+</section>
+
+<section style="padding: 0 24px 88px">
+<div style="max-width: 1160px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 18px">
+<div style="background: #F4F7F8; border-radius: 24px; padding: 30px; display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-size: 22px; font-weight: 750">Источники азкаров</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3F4B48">Утренние и вечерние — по сборнику шейха аль-Усайми в переводе Мухаммада Ахмедова. После намаза и повседневные — по «Крепости мусульманина». У каждого азкара указан источник хадиса.</p>
+<div lang="ar" dir="rtl" style="font-family: 'Noto Naskh Arabic', serif; font-size: 28px; line-height: 1.7; color: #367350; text-align: right">سُبْحَانَ اللهِ وَبِحَمْدِهِ</div>
+</div>
+<div style="background: #F4F7F8; border-radius: 24px; padding: 30px; display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-size: 22px; font-weight: 750">Методы расчёта</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3F4B48">ДУМ России (16° / 15°) — по умолчанию; Всемирная исламская лига, Университет Карачи, Диянет, Египет, Умм аль-Кура, ISNA и свои углы. Для белых ночей — поправка для северных широт.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3F4B48">65 городов в списке, любой другой — по GPS или координатам.</p>
+</div>
+</div>
+</section>
+
+<section id="download" style="padding: 0 24px 96px">
+<div style="position: relative; overflow: hidden; max-width: 1160px; margin: 0 auto; background: #152120; border-radius: 32px; padding: 56px 48px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px">
+<svg aria-hidden="true" width="420" height="420" viewBox="0 0 100 100" style="position: absolute; right: -90px; top: -110px"><g fill="none" stroke="#C9A24A" stroke-opacity="0.35" stroke-width="0.8"><rect x="22" y="22" width="56" height="56"></rect><rect x="22" y="22" width="56" height="56" transform="rotate(45 50 50)"></rect><circle cx="50" cy="50" r="18"></circle></g></svg>
+<div style="position: relative; display: flex; align-items: center; gap: 22px; flex: 1 1 420px">
+<img src="./assets/679a1de49993ce9b68a0da076479c8dd.png" alt="Иконка приложения" style="width: 88px; height: 88px; border-radius: 22px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h2 style="margin: 0; font-size: 34px; font-weight: 800; color: #FFFFFF; letter-spacing: -0.5px">Скачайте «Намаз и азкары»</h2>
+<p style="margin: 0; font-size: 16px; color: #C3CDCA">Бесплатно · Android · версия 1.0 · APK в Telegram-канале</p>
+</div>
+</div>
+<a href="https://t.me/invtcsxtvkml/23" target="_blank" rel="noopener" style="position: relative; display: inline-flex; align-items: center; gap: 10px; background: #C9A24A; color: #152120; text-decoration: none; font-size: 17px; font-weight: 700; padding: 17px 28px; border-radius: 16px">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16" fill="none" stroke="#152120" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+Скачать APK</a>
+</div>
+<div style="max-width: 1160px; margin: 28px auto 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 14px">
+<span style="font-size: 14px; line-height: 1.5; color: #55625F; text-align: center">Пусть Аллах примет наши молитвы. Замечания и предложения — автору:</span>
+<a href="https://t.me/akhmedov_dev" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; background: rgba(45,106,153,0.10); color: #1F4E73; text-decoration: none; font-size: 15px; font-weight: 650; padding: 12px 20px; border-radius: 14px; min-height: 20px">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24"><path d="M21 4 3 11l6 2.2L18 7l-7 7.6.4 5.4 3.1-3.6L19 20z" fill="none" stroke="#2D6A99" stroke-width="2" stroke-linejoin="round"></path></svg>
+Telegram</a>
+</div>
+</section>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":3800}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
